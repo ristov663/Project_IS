@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SmartMealPlanner\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF04A0B-4E40-42FB-87B0-553257B6F85C}|SmartMealPlanner.Web\\SmartMealPlanner.Web.csproj|d:\\smartmealplanner\\smartmealplanner.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF04A0B-4E40-42FB-87B0-553257B6F85C}|SmartMealPlanner.Web\\SmartMealPlanner.Web.csproj|solutionrelative:smartmealplanner.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF04A0B-4E40-42FB-87B0-553257B6F85C}|SmartMealPlanner.Web\\SmartMealPlanner.Web.csproj|d:\\smartmealplanner\\smartmealplanner.web\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF04A0B-4E40-42FB-87B0-553257B6F85C}|SmartMealPlanner.Web\\SmartMealPlanner.Web.csproj|solutionrelative:smartmealplanner.web\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF04A0B-4E40-42FB-87B0-553257B6F85C}|SmartMealPlanner.Web\\SmartMealPlanner.Web.csproj|d:\\smartmealplanner\\smartmealplanner.web\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF04A0B-4E40-42FB-87B0-553257B6F85C}|SmartMealPlanner.Web\\SmartMealPlanner.Web.csproj|solutionrelative:smartmealplanner.web\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF04A0B-4E40-42FB-87B0-553257B6F85C}|SmartMealPlanner.Web\\SmartMealPlanner.Web.csproj|d:\\smartmealplanner\\smartmealplanner.web\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF04A0B-4E40-42FB-87B0-553257B6F85C}|SmartMealPlanner.Web\\SmartMealPlanner.Web.csproj|solutionrelative:smartmealplanner.web\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF04A0B-4E40-42FB-87B0-553257B6F85C}|SmartMealPlanner.Web\\SmartMealPlanner.Web.csproj|d:\\smartmealplanner\\smartmealplanner.web\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFF04A0B-4E40-42FB-87B0-553257B6F85C}|SmartMealPlanner.Web\\SmartMealPlanner.Web.csproj|solutionrelative:smartmealplanner.web\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SmartMealPlanner\\SmartMealPlanner.Web\\Program.cs",
+              "RelativeDocumentMoniker": "SmartMealPlanner.Web\\Program.cs",
+              "ToolTip": "D:\\SmartMealPlanner\\SmartMealPlanner.Web\\Program.cs",
+              "RelativeToolTip": "SmartMealPlanner.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T09:51:17.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\SmartMealPlanner\\SmartMealPlanner.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "SmartMealPlanner.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\SmartMealPlanner\\SmartMealPlanner.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "SmartMealPlanner.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:48:30.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "D:\\SmartMealPlanner\\SmartMealPlanner.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "SmartMealPlanner.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "D:\\SmartMealPlanner\\SmartMealPlanner.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "SmartMealPlanner.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAwJEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T14:51:02.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "D:\\SmartMealPlanner\\SmartMealPlanner.Web\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "SmartMealPlanner.Web\\Models\\Enums.cs",
+              "ToolTip": "D:\\SmartMealPlanner\\SmartMealPlanner.Web\\Models\\Enums.cs",
+              "RelativeToolTip": "SmartMealPlanner.Web\\Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T14:53:50.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\SmartMealPlanner\\SmartMealPlanner.Web\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "SmartMealPlanner.Web\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\SmartMealPlanner\\SmartMealPlanner.Web\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "SmartMealPlanner.Web\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T14:52:40.273Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

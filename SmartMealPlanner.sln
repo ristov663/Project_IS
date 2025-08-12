@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMealPlanner.Web", "SmartMealPlanner.Web\SmartMealPlanner.Web.csproj", "{FFF04A0B-4E40-42FB-87B0-553257B6F85C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMealPlanner.Repository", "SmartMealPlanner.Repository\SmartMealPlanner.Repository.csproj", "{73C2F098-CCB1-4A6E-A971-65DEC1FDA2E3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMealPlanner.Service", "SmartMealPlanner.Service\SmartMealPlanner.Service.csproj", "{5E012F06-7E4B-4B85-9529-49FE55791E94}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMealPlanner.Domain", "SmartMealPlanner.Domain\SmartMealPlanner.Domain.csproj", "{4FB38ABF-DCA6-41B3-BB73-84FDA8C9CDA5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFF04A0B-4E40-42FB-87B0-553257B6F85C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFF04A0B-4E40-42FB-87B0-553257B6F85C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFF04A0B-4E40-42FB-87B0-553257B6F85C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFF04A0B-4E40-42FB-87B0-553257B6F85C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73C2F098-CCB1-4A6E-A971-65DEC1FDA2E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73C2F098-CCB1-4A6E-A971-65DEC1FDA2E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73C2F098-CCB1-4A6E-A971-65DEC1FDA2E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73C2F098-CCB1-4A6E-A971-65DEC1FDA2E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E012F06-7E4B-4B85-9529-49FE55791E94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E012F06-7E4B-4B85-9529-49FE55791E94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E012F06-7E4B-4B85-9529-49FE55791E94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E012F06-7E4B-4B85-9529-49FE55791E94}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FB38ABF-DCA6-41B3-BB73-84FDA8C9CDA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FB38ABF-DCA6-41B3-BB73-84FDA8C9CDA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FB38ABF-DCA6-41B3-BB73-84FDA8C9CDA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FB38ABF-DCA6-41B3-BB73-84FDA8C9CDA5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {58DCFDC4-C2BC-45B6-B314-71559DE5770E}
+	EndGlobalSection
+EndGlobal

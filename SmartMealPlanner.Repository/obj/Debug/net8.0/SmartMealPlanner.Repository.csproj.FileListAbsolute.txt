@@ -1,0 +1,11 @@
+D:\SmartMealPlanner\SmartMealPlanner.Repository\bin\Debug\net8.0\SmartMealPlanner.Repository.deps.json
+D:\SmartMealPlanner\SmartMealPlanner.Repository\bin\Debug\net8.0\SmartMealPlanner.Repository.dll
+D:\SmartMealPlanner\SmartMealPlanner.Repository\bin\Debug\net8.0\SmartMealPlanner.Repository.pdb
+D:\SmartMealPlanner\SmartMealPlanner.Repository\obj\Debug\net8.0\SmartMealPlanner.Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\SmartMealPlanner\SmartMealPlanner.Repository\obj\Debug\net8.0\SmartMealPlanner.Repository.AssemblyInfoInputs.cache
+D:\SmartMealPlanner\SmartMealPlanner.Repository\obj\Debug\net8.0\SmartMealPlanner.Repository.AssemblyInfo.cs
+D:\SmartMealPlanner\SmartMealPlanner.Repository\obj\Debug\net8.0\SmartMealPlanner.Repository.csproj.CoreCompileInputs.cache
+D:\SmartMealPlanner\SmartMealPlanner.Repository\obj\Debug\net8.0\SmartMealPlanner.Repository.dll
+D:\SmartMealPlanner\SmartMealPlanner.Repository\obj\Debug\net8.0\refint\SmartMealPlanner.Repository.dll
+D:\SmartMealPlanner\SmartMealPlanner.Repository\obj\Debug\net8.0\SmartMealPlanner.Repository.pdb
+D:\SmartMealPlanner\SmartMealPlanner.Repository\obj\Debug\net8.0\ref\SmartMealPlanner.Repository.dll

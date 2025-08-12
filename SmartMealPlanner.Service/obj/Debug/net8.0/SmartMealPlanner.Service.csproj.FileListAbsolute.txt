@@ -1,0 +1,11 @@
+D:\SmartMealPlanner\SmartMealPlanner.Service\bin\Debug\net8.0\SmartMealPlanner.Service.deps.json
+D:\SmartMealPlanner\SmartMealPlanner.Service\bin\Debug\net8.0\SmartMealPlanner.Service.dll
+D:\SmartMealPlanner\SmartMealPlanner.Service\bin\Debug\net8.0\SmartMealPlanner.Service.pdb
+D:\SmartMealPlanner\SmartMealPlanner.Service\obj\Debug\net8.0\SmartMealPlanner.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\SmartMealPlanner\SmartMealPlanner.Service\obj\Debug\net8.0\SmartMealPlanner.Service.AssemblyInfoInputs.cache
+D:\SmartMealPlanner\SmartMealPlanner.Service\obj\Debug\net8.0\SmartMealPlanner.Service.AssemblyInfo.cs
+D:\SmartMealPlanner\SmartMealPlanner.Service\obj\Debug\net8.0\SmartMealPlanner.Service.csproj.CoreCompileInputs.cache
+D:\SmartMealPlanner\SmartMealPlanner.Service\obj\Debug\net8.0\SmartMealPlanner.Service.dll
+D:\SmartMealPlanner\SmartMealPlanner.Service\obj\Debug\net8.0\refint\SmartMealPlanner.Service.dll
+D:\SmartMealPlanner\SmartMealPlanner.Service\obj\Debug\net8.0\SmartMealPlanner.Service.pdb
+D:\SmartMealPlanner\SmartMealPlanner.Service\obj\Debug\net8.0\ref\SmartMealPlanner.Service.dll
